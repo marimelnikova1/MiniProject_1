@@ -5,7 +5,15 @@ Q1: Neural Spike Patterns
 This part includes models of three different neuron firing patterns (regular, irregular, bursting) and the main goal is to distinguish their different behaviours. 
 Design: Three neuron models with 5 seconds simulated recordings. Analysis aimed to highlight the differences between the patterns includes raster plots, inter-spike interval distributions, firing rates, variability, model validation and comparison of different realizations. The built models are tested and analysed to check the suggestion that the model works as intended. 
 
-Q2: Laptop Data Analysis
+Q2: Laptop Data Analysis 
+The analysis includes:
+Data inspection and preparation.
+Standardization of operating system categories.
+Extraction of storage types.
+Comparison of laptop weight by laptop type.
+Analysis of the relationship between RAM capacity and price.
+Comparison of RAM capacity across manufacturers.
+Outlier detection and analysis.
 
 Dataset: laptop_price_dataset.csv
 
