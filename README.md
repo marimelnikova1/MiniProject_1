@@ -27,6 +27,14 @@ PROJECT STRUCTURE:
 -figures - all the figures generated throughout the data analysis
 
 HOW TO RUN 
+Clone or download the repository.
 
+Install the required libraries using:
+
+pip install -r requirements.txt
+
+Open the notebooks in Jupyter Notebook or VS Code.
+
+Run all cells sequentially from top to bottom.
 
 
